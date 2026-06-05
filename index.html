@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Laurence Vance - Creative Photographer & Visual Storyteller. Exploring raw emotions, cinematic scenes, and timeless stories.">
+  <title>Laurence Vance | Photography & Visual Storytelling</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Three.js and GLTFLoader CDNs -->
+  <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body class="portfolio">
+  
+  <header class="portfolio__header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <ul class="navbar__list">
+        <li class="navbar__item">
+          <a href="work.html" class="navbar__btn navbar__btn--left" aria-label="See my work">
+            <span class="navbar__btn-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+            <span class="navbar__btn-text">See my work</span>
+          </a>
+        </li>
+        <li class="navbar__item">
+          <a href="#catalog" class="navbar__btn navbar__btn--center" aria-label="My catalog">
+            <span class="navbar__btn-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </span>
+            <span class="navbar__btn-text">My catalog</span>
+          </a>
+        </li>
+        <li class="navbar__item">
+          <a href="#booking" class="navbar__btn navbar__btn--right" aria-label="Book a service">
+            <span class="navbar__btn-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <span class="navbar__btn-text">Book a service</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="portfolio__main">
+    
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero Introduction">
+      <div class="hero__container">
+        
+        <div class="hero__left reveal">
+          <hr class="hero__divider">
+          <h2 class="hero__subtitle">Laurence Vance</h2>
+          <p class="hero__tagline">Photography & Visual Storytelling</p>
+        </div>
+
+        <div class="hero__center reveal">
+          <div class="hero__avatar-frame">
+            <div id="avatar-container"></div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal">
+          <p class="hero__intro-text">
+            Hi, I'm Laurence, a photographer passionate about capturing raw emotions, cinematic scenes, and visual stories that transcend the ordinary.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="hero__display-title reveal">
+        <span class="hero__brand-pre">RENCE</span>
+        <h1 class="hero__brand-name">LAURENCE</h1>
+      </div>
+    </section>
+
+    <!-- Tools & Skills Marquee -->
+    <section class="marquee-skills" aria-label="Tools and Skills">
+      <div class="marquee-skills__container">
+        <div class="marquee-skills__track">
+          <!-- First set of skills -->
+          <span class="marquee-skills__item">ADOBE LIGHTROOM</span>
+          <span class="marquee-skills__item">ADOBE PHOTOSHOP</span>
+          <span class="marquee-skills__item">CANVA PRESET</span>
+          <span class="marquee-skills__item">CAPTURE ONE PRO</span>
+          <span class="marquee-skills__item">DAVINCI RESOLVE</span>
+          <span class="marquee-skills__item">FUJIFILM SIMULATIONS</span>
+          <span class="marquee-skills__item">ANALOG FILM DEVEL</span>
+          <span class="marquee-skills__item">LEICA MONOCHROM</span>
+          <!-- Duplicate set for seamless looping -->
+          <span class="marquee-skills__item">ADOBE LIGHTROOM</span>
+          <span class="marquee-skills__item">ADOBE PHOTOSHOP</span>
+          <span class="marquee-skills__item">CANVA PRESET</span>
+          <span class="marquee-skills__item">CAPTURE ONE PRO</span>
+          <span class="marquee-skills__item">DAVINCI RESOLVE</span>
+          <span class="marquee-skills__item">FUJIFILM SIMULATIONS</span>
+          <span class="marquee-skills__item">ANALOG FILM DEVEL</span>
+          <span class="marquee-skills__item">LEICA MONOCHROM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tagline Section -->
+    <section class="tagline-section reveal" aria-label="Our Philosophy">
+      <div class="tagline-section__content">
+        <h3 class="tagline-section__heading">
+          Crafting incredible, impactful,<br>timeless photography.
+        </h3>
+        <p class="tagline-section__description">
+          Photography is more than just framing a scene; it is the art of capturing an ephemeral moment and freezing it forever. My philosophy focuses on cinematic color grading, raw unposed interactions, and working with ambient shadows to weave deep narratives in single frames.
+        </p>
+      </div>
+    </section>
+
+    <!-- Client Logos / Brand Strip -->
+    <section class="brands" aria-label="Featured Clients">
+      <div class="brands__container">
+        <!-- Row 1 -->
+        <div class="brands__row">
+          <div class="brands__track brands__track--forward">
+            <span class="brands__logo">VOGUE SHOWCASE</span>
+            <span class="brands__logo">LEICA COLLECTIVE</span>
+            <span class="brands__logo">NATIONAL GEOGRAPHIC</span>
+            <span class="brands__logo">HASSELBLAD FORUM</span>
+            <span class="brands__logo">NY FASHION WEEK</span>
+            <span class="brands__logo">SONY VISUALS</span>
+            <!-- Duplicates -->
+            <span class="brands__logo">VOGUE SHOWCASE</span>
+            <span class="brands__logo">LEICA COLLECTIVE</span>
+            <span class="brands__logo">NATIONAL GEOGRAPHIC</span>
+            <span class="brands__logo">HASSELBLAD FORUM</span>
+            <span class="brands__logo">NY FASHION WEEK</span>
+            <span class="brands__logo">SONY VISUALS</span>
+          </div>
+        </div>
+        <!-- Row 2 -->
+        <div class="brands__row">
+          <div class="brands__track brands__track--reverse">
+            <span class="brands__logo">KINFOLK MAGAZINE</span>
+            <span class="brands__logo">CEREAL MAG</span>
+            <span class="brands__logo">APERTURE FOUNDATION</span>
+            <span class="brands__logo">MAGNUM PHOTOS</span>
+            <span class="brands__logo">TASCHEN BOOKS</span>
+            <span class="brands__logo">CANON VISION</span>
+            <!-- Duplicates -->
+            <span class="brands__logo">KINFOLK MAGAZINE</span>
+            <span class="brands__logo">CEREAL MAG</span>
+            <span class="brands__logo">APERTURE FOUNDATION</span>
+            <span class="brands__logo">MAGNUM PHOTOS</span>
+            <span class="brands__logo">TASCHEN BOOKS</span>
+            <span class="brands__logo">CANON VISION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do / Services Section -->
+    <section class="services reveal" id="services" aria-label="Services Offered">
+      <h2 class="services__heading">what I do</h2>
+      
+      <div class="services__grid">
+        
+        <!-- Card 1 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=PORTRAIT" alt="Portrait photography service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">PORTRAIT PHOTOGRAPHY</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Portrait Photography service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=STREET" alt="Street photography service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">STREET PHOTOGRAPHY</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Street Photography service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=EVENT" alt="Event coverage service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">EVENT COVERAGE</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Event Coverage service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=PRODUCT" alt="Product photography service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">PRODUCT PHOTOGRAPHY</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Product Photography service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=TRAVEL" alt="Landscape and travel photography service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">LANDSCAPE & TRAVEL</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Landscape and Travel photography service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="service-card">
+          <div class="service-card__left">
+            <img src="https://placehold.co/80x80/1a1a1a/2ECC71?text=EDITING" alt="Photo editing service thumbnail" class="service-card__thumb" width="80" height="80">
+          </div>
+          <div class="service-card__middle">
+            <h3 class="service-card__title">PHOTO EDITING</h3>
+          </div>
+          <div class="service-card__right">
+            <a href="#booking" class="service-card__link-btn" aria-label="Book Photo Editing service">
+              <svg class="service-card__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="portfolio__footer" id="booking">
+    <div class="footer-contact">
+      <h2 class="footer-contact__heading">Contact me</h2>
+      <div class="footer-contact__chips">
+        <a href="mailto:laurence@example.com" class="social-chip" aria-label="Email Laurence Vance">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </span>
+          <span class="social-chip__label">Gmail</span>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Instagram Profile">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </span>
+          <span class="social-chip__label">Instagram</span>
+        </a>
+        <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="WhatsApp Chat">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </span>
+          <span class="social-chip__label">WhatsApp</span>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Twitter X Profile">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </span>
+          <span class="social-chip__label">Twitter/X</span>
+        </a>
+        <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Pinterest Profile">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="2" x2="22" y2="6"></line>
+              <path d="M7.5 10.5c.83-.5 1.5-1.5 2-2.5.5-1 1-2 1.5-3.5"></path>
+              <circle cx="12" cy="12" r="10"></circle>
+            </svg>
+          </span>
+          <span class="social-chip__label">Pinterest</span>
+        </a>
+        <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="Behance Portfolio">
+          <span class="social-chip__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12h-8M12 9h8"></path>
+              <path d="M6 6h4a3 3 0 0 1 0 6H6V6z"></path>
+              <path d="M6 12h4a3 3 0 0 1 0 6H6v-6z"></path>
+            </svg>
+          </span>
+          <span class="social-chip__label">Behance</span>
+        </a>
+      </div>
+      <p class="portfolio__copy">&copy; 2026 Laurence Vance. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
